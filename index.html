@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beauty Glow — Интернет-магазин косметики</title>
+    <link rel="stylesheet" href="style.css" />
+  <script src="/_aistudio-iframe.js?v=b4dec409"></script></head>
+  <body>
+    <div id="promo-bar" class="promo-bar">
+      <div class="container promo-inner">
+        <p>
+          Твоя красота — твоя уверенность! Скидка 15% на первый заказ по промокоду
+          <strong>GLOW15</strong>
+        </p>
+        <button type="button" id="close-promo" class="promo-close" aria-label="Скрыть акцию">
+          ✕
+        </button>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand" data-page="home">
+          <svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <circle cx="18" cy="18" r="16.5" fill="#FBF0F2" stroke="#C59B4E" stroke-width="1.25" />
+            <path
+              d="M18 7C19.6 13.4 22.6 16.4 29 18C22.6 19.6 19.6 22.6 18 29C16.4 22.6 13.4 19.6 7 18C13.4 16.4 16.4 13.4 18 7Z"
+              stroke="#A87E34"
+              stroke-width="1.4"
+              stroke-linejoin="round"
+            />
+            <circle cx="18" cy="18" r="2.2" fill="#C59B4E" />
+          </svg>
+          <span>Beauty <em>Glow</em></span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Главное меню">
+          <button type="button" class="nav-link active" data-page="home">Главная</button>
+          <button type="button" class="nav-link" data-page="catalog">Каталог</button>
+          <button type="button" class="nav-link" data-page="about">О магазине</button>
+          <button type="button" class="nav-link" data-page="delivery">Доставка и оплата</button>
+          <button type="button" class="nav-link" data-page="contacts">Контакты</button>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" id="cart-btn" class="btn btn-dark btn-sm">
+            Корзина (<span id="cart-count">0</span>)
+          </button>
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="mobile-toggle"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="nav-mobile hidden" aria-label="Мобильное меню">
+        <button type="button" class="nav-link active" data-page="home">Главная</button>
+        <button type="button" class="nav-link" data-page="catalog">Каталог</button>
+        <button type="button" class="nav-link" data-page="about">О магазине</button>
+        <button type="button" class="nav-link" data-page="delivery">Доставка и оплата</button>
+        <button type="button" class="nav-link" data-page="contacts">Контакты</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="page-home" class="page active">
+        <div class="hero">
+          <div class="container hero-grid">
+            <div class="hero-content">
+              <p class="kicker">Твоя красота — твоя уверенность!</p>
+              <h1>Открой свою красоту вместе с Beauty Glow</h1>
+              <p class="hero-text">
+                Эстетичная коллекция косметики для ежедневного ухода за кожей лица и тела,
+                стойкого макияжа, сияния волос и утончённых ароматов.
+              </p>
+              <div class="hero-buttons">
+                <button type="button" id="hero-to-catalog" class="btn btn-dark">
+                  Перейти в каталог →
+                </button>
+                <button type="button" class="btn btn-outline" data-page="about">
+                  О магазине
+                </button>
+              </div>
+              <div class="hero-meta">
+                <span>12 средств в коллекции</span> ·
+                <span>Бесплатная доставка от 2 500 сом</span> ·
+                <span>Скидка 15% по коду GLOW15</span>
+              </div>
+            </div>
+
+            <div class="hero-visual">
+              <svg viewBox="0 0 480 340" class="hero-illustration" aria-label="Коллекция косметики Beauty Glow">
+                <defs>
+                  <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#FBF0F2" />
+                    <stop offset="100%" stop-color="#EFE3D7" />
+                  </linearGradient>
+                  <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#D8B36A" />
+                    <stop offset="100%" stop-color="#9E7630" />
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="340" rx="18" fill="url(#heroBg)" />
+                <circle cx="380" cy="80" r="90" fill="#FFFFFF" opacity="0.45" />
+                <circle cx="110" cy="270" r="70" fill="#F4D7DD" opacity="0.55" />
+                <rect x="75" y="252" width="330" height="34" rx="10" fill="#FFFFFF" stroke="#E4D3C8" />
+                <rect x="135" y="135" width="76" height="117" rx="14" fill="#FFFFFF" stroke="#D8C2B4" stroke-width="1.5" />
+                <rect x="145" y="160" width="56" height="68" rx="6" fill="#FBF0F2" />
+                <text x="173" y="192" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#241B1A">Beauty</text>
+                <text x="173" y="206" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#9E7630">GLOW</text>
+                <rect x="155" y="112" width="36" height="23" rx="4" fill="url(#goldGrad)" />
+                <rect x="166" y="88" width="14" height="24" rx="7" fill="#FFFFFF" stroke="#D8C2B4" />
+                <rect x="248" y="178" width="106" height="74" rx="14" fill="#FFFFFF" stroke="#D8C2B4" stroke-width="1.5" />
+                <rect x="245" y="160" width="112" height="22" rx="6" fill="url(#goldGrad)" />
+                <text x="301" y="218" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#241B1A">Silk Cream</text>
+                <text x="301" y="233" text-anchor="middle" font-size="9" fill="#7A6A67">50 ml</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="container section-block">
+          <div class="section-head">
+            <div>
+              <p class="kicker">Выбор покупателей</p>
+              <h2>Популярные товары</h2>
+            </div>
+            <button type="button" class="link-action" data-page="catalog">
+              Смотреть весь каталог →
+            </button>
+          </div>
+          <div id="popular-grid" class="product-grid"></div>
+        </div>
+
+        <div class="advantages-band">
+          <div class="container">
+            <p class="kicker">Почему выбирают нас</p>
+            <h2>Преимущества магазина Beauty Glow</h2>
+            <div class="advantages-grid">
+              <div class="adv-card">
+                <h3>Проверенное качество</h3>
+                <p>Деликатные формулы с гиалуроновой кислотой, церамидами и натуральными маслами.</p>
+              </div>
+              <div class="adv-card">
+                <h3>Быстрая доставка</h3>
+                <p>По Бишкеку — за 1–2 часа, в регионы Кыргызстана — от 1 до 3 рабочих дней.</p>
+              </div>
+              <div class="adv-card">
+                <h3>Эстетичная упаковка</h3>
+                <p>Каждый заказ бережно упакован в фирменную коробку с подарочной карточкой.</p>
+              </div>
+              <div class="adv-card">
+                <h3>Бонусы клиентам</h3>
+                <p>Накопительные скидки до 12% по программе «Glow Club» и подарки к заказам.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="page-catalog" class="page">
+        <div class="container section-block">
+          <div class="catalog-top">
+            <div>
+              <p class="kicker">Демонстрационная коллекция · Цены в KGS</p>
+              <h1>Каталог товаров</h1>
+            </div>
+            <div class="catalog-controls">
+              <input
+                type="search"
+                id="search-input"
+                placeholder="Поиск по названию..."
+                aria-label="Поиск товаров"
+              />
+              <select id="sort-select" aria-label="Сортировка по цене">
+                <option value="default">По умолчанию</option>
+                <option value="asc">Сначала дешевле</option>
+                <option value="desc">Сначала дороже</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="category-tabs" class="category-tabs" role="group" aria-label="Категории">
+            <button type="button" class="tab active" data-category="Все категории">Все категории</button>
+            <button type="button" class="tab" data-category="Уход за лицом">Уход за лицом</button>
+            <button type="button" class="tab" data-category="Декоративная косметика">Декоративная косметика</button>
+            <button type="button" class="tab" data-category="Уход за волосами">Уход за волосами</button>
+            <button type="button" class="tab" data-category="Парфюмерия">Парфюмерия</button>
+            <button type="button" class="tab" data-category="Средства для тела">Средства для тела</button>
+          </div>
+
+          <div id="catalog-grid" class="product-grid"></div>
+        </div>
+      </section>
+
+      <section id="page-about" class="page">
+        <div class="container section-block">
+          <p class="kicker">О бренде Beauty Glow</p>
+          <h1>История, миссия и забота о вашей коже</h1>
+          <div class="info-grid">
+            <div class="info-card">
+              <h2>История создания</h2>
+              <p>
+                Beauty Glow создан как современный учебный проект в сфере электронного бизнеса
+                с идеей объединить бережный уход, декоративную косметику и удобный онлайн-сервис
+                для девушек и женщин от 16 до 40 лет.
+              </p>
+            </div>
+            <div class="info-card">
+              <h2>Миссия и цели</h2>
+              <p>
+                Помогать каждой покупательнице чувствовать уверенность в своей естественной
+                красоте. Наш главный принцип: «Твоя красота — твоя уверенность!».
+              </p>
+            </div>
+            <div class="info-card">
+              <h2>Качество товаров</h2>
+              <p>
+                Демонстрационная линейка разработана с фокусом на увлажняющие и питательные
+                компоненты: гиалуроновую кислоту, церамиды, масло камелии и витамин С.
+              </p>
+            </div>
+            <div class="info-card">
+              <h2>Сервис для клиентов</h2>
+              <p>
+                Честные цены в кыргызских сомах (KGS), подробные описания объёма и способа
+                применения, а также накопительные скидки для постоянных покупателей.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="page-delivery" class="page">
+        <div class="container section-block">
+          <p class="kicker">Удобство и надёжность</p>
+          <h1>Доставка и оплата</h1>
+          <div class="info-grid">
+            <div class="info-card">
+              <h2>Условия и сроки доставки</h2>
+              <ul>
+                <li><strong>По Бишкеку:</strong> курьером за 1–2 часа или на следующий день. Стоимость 200 сом, от 2 500 сом — <strong>бесплатно</strong>.</li>
+                <li><strong>По регионам Кыргызстана:</strong> доставка в Ош, Каракол, Нарын и другие города за 1–3 рабочих дня.</li>
+                <li><strong>Самовывоз:</strong> бесплатно по адресу г. Бишкек, ул. Киевская, 124 (10:00–20:00).</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <h2>Способы оплаты</h2>
+              <ul>
+                <li><strong>Наличными курьеру</strong> при получении и проверке заказа.</li>
+                <li><strong>Банковские карты:</strong> Элкарт, Visa, Mastercard.</li>
+                <li><strong>Электронные кошельки:</strong> MBank, О!Деньги, ЭЛСОМ.</li>
+              </ul>
+            </div>
+            <div class="info-card full-span">
+              <h2>Возврат и обмен</h2>
+              <p>
+                Парфюмерно-косметические товары надлежащего качества после вскрытия упаковки
+                возврату не подлежат. При обнаружении дефекта или повреждения флакона при
+                доставке мы бесплатно заменим товар или вернём 100% стоимости в течение 7 дней.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="page-contacts" class="page">
+        <div class="container section-block contacts-grid">
+          <div class="info-card">
+            <p class="kicker">Мы всегда на связи</p>
+            <h1>Контакты</h1>
+            <p><strong>Адрес шоурума:</strong> г. Бишкек, ул. Киевская, 124</p>
+            <p><strong>Телефон:</strong> +996 (555) 24-18-90</p>
+            <p><strong>Email:</strong> hello@beautyglow.kg</p>
+            <p><strong>Режим работы:</strong> ежедневно с 10:00 до 20:00</p>
+            <div class="social-links">
+              <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram @beautyglow.kg</a> ·
+              <a href="https://t.me" target="_blank" rel="noreferrer">Telegram</a> ·
+              <a href="https://wa.me" target="_blank" rel="noreferrer">WhatsApp</a>
+            </div>
+          </div>
+
+          <form id="contact-form" class="info-card">
+            <h2>Форма обратной связи</h2>
+            <label for="contact-name">Ваше имя</label>
+            <input type="text" id="contact-name" placeholder="Мадина Токтогулова" />
+
+            <label for="contact-email">Email или телефон</label>
+            <input type="text" id="contact-email" placeholder="example@mail.kg" />
+
+            <label for="contact-message">Сообщение</label>
+            <textarea id="contact-message" rows="4" placeholder="Ваш вопрос по косметике или заказу..."></textarea>
+
+            <div id="contact-feedback" class="form-msg hidden"></div>
+            <button type="submit" class="btn btn-dark">Отправить сообщение</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div id="cart-drawer" class="drawer-backdrop hidden" role="dialog" aria-modal="true" aria-label="Корзина">
+      <div class="drawer">
+        <div class="drawer-head">
+          <h2>Корзина покупок</h2>
+          <button type="button" id="close-cart" class="promo-close" aria-label="Закрыть корзину">✕</button>
+        </div>
+
+        <div class="drawer-body">
+          <div id="cart-empty" class="cart-empty">
+            <p>Ваша корзина пока пуста.</p>
+            <button type="button" id="empty-to-catalog" class="btn btn-dark btn-sm">Перейти в каталог</button>
+          </div>
+
+          <div id="cart-items" class="cart-items"></div>
+
+          <form id="promo-form" class="promo-box hidden">
+            <label for="promo-input">Промокод (попробуйте <strong>GLOW15</strong>)</label>
+            <div class="promo-row">
+              <input type="text" id="promo-input" placeholder="GLOW15" />
+              <button type="submit" class="btn btn-outline btn-sm">Применить</button>
+            </div>
+            <p id="promo-msg" class="form-msg hidden"></p>
+          </form>
+
+          <form id="checkout-form" class="checkout-box hidden">
+            <h3>Оформление заказа</h3>
+            <label for="co-name">Имя и фамилия</label>
+            <input type="text" id="co-name" placeholder="Айгерим Асанова" />
+            <label for="co-phone">Телефон</label>
+            <input type="tel" id="co-phone" placeholder="+996 (555) 12-34-56" />
+            <label for="co-address">Адрес доставки</label>
+            <input type="text" id="co-address" placeholder="г. Бишкек, ул. Киевская, 124" />
+            <label for="co-payment">Способ оплаты</label>
+            <select id="co-payment">
+              <option value="Наличными курьеру">Наличными курьеру</option>
+              <option value="Банковской картой">Банковской картой</option>
+              <option value="MBank / О!Деньги">MBank / О!Деньги</option>
+            </select>
+            <p id="co-error" class="form-msg error hidden"></p>
+            <button type="submit" class="btn btn-gold">Подтвердить заказ</button>
+          </form>
+
+          <div id="order-success" class="order-success hidden">
+            <h3>Заказ успешно оформлен!</h3>
+            <p id="order-success-text"></p>
+            <button type="button" id="close-success-btn" class="btn btn-dark">Продолжить покупки</button>
+          </div>
+        </div>
+
+        <div id="cart-footer" class="drawer-foot hidden">
+          <div class="totals">
+            <div><span>Товары:</span><strong id="subtotal-val">0 сом</strong></div>
+            <div id="discount-row" class="hidden discount"><span>Скидка 15%:</span><strong id="discount-val">0 сом</strong></div>
+            <div><span>Доставка:</span><strong id="delivery-val">0 сом</strong></div>
+            <div class="grand"><span>Итого:</span><strong id="total-val">0 сом</strong></div>
+          </div>
+          <div class="drawer-buttons">
+            <button type="button" id="clear-cart-btn" class="btn btn-outline btn-sm">Очистить</button>
+            <button type="button" id="open-checkout-btn" class="btn btn-dark">Оформить заказ</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast hidden" role="status"></div>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>Beauty Glow</strong> — Твоя красота — твоя уверенность!
+        </div>
+        <div class="footer-links">
+          <button type="button" data-page="home">Главная</button>
+          <button type="button" data-page="catalog">Каталог</button>
+          <button type="button" data-page="about">О магазине</button>
+          <button type="button" data-page="delivery">Доставка и оплата</button>
+          <button type="button" data-page="contacts">Контакты</button>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
